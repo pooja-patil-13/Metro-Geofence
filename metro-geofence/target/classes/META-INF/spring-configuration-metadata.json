@@ -1,0 +1,33 @@
+{
+  "groups": [
+    {
+      "name": "metro",
+      "type": "com.metro.geofence.config.StationProperties",
+      "sourceType": "com.metro.geofence.config.StationProperties"
+    },
+    {
+      "name": "metro.messages",
+      "type": "com.metro.geofence.config.StationProperties$Messages",
+      "sourceType": "com.metro.geofence.config.StationProperties",
+      "sourceMethod": "getMessages()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "metro.messages.enter",
+      "type": "java.lang.String",
+      "sourceType": "com.metro.geofence.config.StationProperties$Messages"
+    },
+    {
+      "name": "metro.messages.exit",
+      "type": "java.lang.String",
+      "sourceType": "com.metro.geofence.config.StationProperties$Messages"
+    },
+    {
+      "name": "metro.stations",
+      "type": "java.util.List<com.metro.geofence.config.StationProperties$Station>",
+      "sourceType": "com.metro.geofence.config.StationProperties"
+    }
+  ],
+  "hints": []
+}

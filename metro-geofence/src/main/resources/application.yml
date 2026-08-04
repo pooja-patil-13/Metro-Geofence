@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+
+metro:
+  stations:
+    - name: Civil Court Metro
+      latitude: 18.5303
+      longitude: 73.8446
+      radiusMeters: 120
+
+
+
+  messages:
+    enter: "Welcome to %s Station"
+    exit: "Hope you had a wonderful journey"
