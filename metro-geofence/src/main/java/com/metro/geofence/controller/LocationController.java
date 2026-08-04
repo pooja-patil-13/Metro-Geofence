@@ -3,6 +3,7 @@ package com.metro.geofence.controller;
 import com.metro.geofence.dto.GeofenceResponse;
 import com.metro.geofence.dto.LocationRequest;
 import com.metro.geofence.service.GeofenceService;
+import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -22,7 +23,7 @@ public class LocationController {
     }
 
     @PostMapping
-    public GeofenceResponse updateLocation(@RequestBody LocationRequest request) {
+    public GeofenceResponse updateLocation(@Valid @RequestBody LocationRequest request) {
         return geofenceService.processLocationUpdate(request);
     }
 }
